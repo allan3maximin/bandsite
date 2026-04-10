@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ページが見つかりません | 【バンド名】</title><!-- TODO: 差し替え -->
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .not-found {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 1.25rem;
+      gap: 1.25rem;
+    }
+    .not-found-num {
+      font-family: var(--font-heading);
+      font-size: clamp(5rem, 20vw, 10rem);
+      color: var(--color-primary);
+      line-height: 1;
+      letter-spacing: 0.05em;
+    }
+    .not-found-msg {
+      font-size: 1.05rem;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+  <div class="not-found">
+    <p class="not-found-num">404</p>
+    <p class="not-found-msg">お探しのページは見つかりませんでした。</p>
+    <a href="./" class="btn-primary">トップページに戻る</a>
+  </div>
+</body>
+</html>

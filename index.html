@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 基本SEO -->
+  <title>リストネコ Official Website</title><!-- TODO: 差し替え -->
+  <meta name="description" content="【バンド紹介文50〜120文字。例：東京発・20代女性4人組ロックバンド。かわいい見た目とガチのサウンドが交差する、新感覚のロックを届けます。】"><!-- TODO: 差し替え -->
+  <link rel="canonical" href="https://www.risutoneko.jp/"><!-- TODO: 差し替え -->
+
+  <!-- OGP -->
+  <meta property="og:title" content="リストネコ Official Website"><!-- TODO: 差し替え -->
+  <meta property="og:description" content="【キャッチコピー or バンド紹介1行】"><!-- TODO: 差し替え -->
+  <meta property="og:image" content="https://【本番URL】/assets/images/ogp.jpg"><!-- TODO: 差し替え -->
+  <meta property="og:url" content="https://【本番URL】/"><!-- TODO: 差し替え -->
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@YOUR_BAND_ACCOUNT"><!-- TODO: 差し替え -->
+
+  <!-- ファビコン -->
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+
+  <!-- Google Fonts（★Opusの指定に従って差し替え） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- TODO: Opusのフォント指定に差し替え。現在はプレースホルダーとしてNoto Sans JPを使用 -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- GA4（★トラッキングID差し替え） -->
+  <!-- TODO: GA4のトラッキングIDを実際のものに差し替え -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <!-- 構造化データ（MusicGroup） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "リストネコ",
+    "url": "https://【本番URL】/",
+    "image": "https://【本番URL】/assets/images/ogp.jpg",
+    "genre": "Rock",
+    "description": "【バンド紹介文】"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ========================================
+    ナビゲーション
+  ======================================== -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#hero" class="header-logo">
+        <!-- TODO: 実素材に差し替え -->
+        <img src="assets/images/logo.png" alt="リストネコロゴ" width="160" height="48">
+      </a>
+
+      <button
+        class="hamburger"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#music" class="nav-link">Music</a></li>
+          <li><a href="#live" class="nav-link">Live</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========================================
+      Hero セクション（Step 4）
+    ======================================== -->
+    <section id="hero">
+      <!-- TODO: 実素材に差し替え（hero_main.jpg） -->
+      <div class="hero-inner">
+        <h1 class="hero-title">
+          <!-- TODO: ロゴ画像があれば <img> に差し替え -->
+          リストネコ
+        </h1>
+        <p class="hero-catch"><!-- TODO: 差し替え -->かわいいだけじゃ終わらない。</p>
+
+        <a href="#music" class="btn-primary">Listen Now</a>
+
+        <ul class="hero-sns" aria-label="SNSリンク">
+          <li>
+            <!-- TODO: 実素材に差し替え -->
+            <a href="https://x.com/YOUR_BAND_ACCOUNT" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="24" height="24">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/YOUR_BAND_ACCOUNT" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="24" height="24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.tiktok.com/@YOUR_BAND_ACCOUNT" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="24" height="24">
+                <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.74a4.85 4.85 0 01-1.01-.05z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/@YOUR_BAND_CHANNEL" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="24" height="24">
+                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================================
+      About セクション（Step 5）
+    ======================================== -->
+    <section id="about">
+      <div class="section-inner">
+        <h2 class="section-title fade-in">About</h2>
+
+        <p class="about-desc fade-in">
+          <!-- TODO: 差し替え -->
+          東京発・20代女性4人組ロックバンド。かわいいルックスと本格的なサウンドのギャップで、見た人の耳と心を掴む。
+          甘さと鋭さが共存するロックを、ライブハウスから世界へ届けます。
+        </p>
+
+        <!-- TODO: 実素材に差し替え（band_group.jpg） -->
+        <img src="assets/images/band_group.jpg"
+             alt="バンドメンバー集合写真"
+             loading="lazy"
+             width="1200" height="800"
+             class="about-band-img fade-in">
+
+        <div class="member-grid">
+
+          <div class="member-card fade-in">
+            <img src="assets/images/member_01.jpg"
+                 alt="まる"
+                 loading="lazy"
+                 width="600" height="600">
+            <!-- TODO: 実素材に差し替え -->
+            <h3>まる</h3>
+            <span class="member-role">Vocal & Guitar</span>
+            <p>精一杯歌います！</p>
+          </div>
+
+          <div class="member-card fade-in">
+            <img src="assets/images/member_02.jpg"
+                 alt="あかり"
+                 loading="lazy"
+                 width="600" height="600">
+            <!-- TODO: 実素材に差し替え -->
+            <h3>あかり</h3>
+            <span class="member-role">Guitar</span>
+            <p>CRAZY GUITAR AKARI</p>
+          </div>
+
+          <div class="member-card fade-in">
+            <img src="assets/images/member_03.jpg"
+                 alt="あおば"
+                 loading="lazy"
+                 width="600" height="600">
+            <!-- TODO: 実素材に差し替え -->
+            <h3>あおば</h3>
+            <span class="member-role">Bass</span>
+            <p>ON BASS AOBA</p>
+          </div>
+
+          <div class="member-card fade-in">
+            <img src="assets/images/member_04.jpg"
+                 alt="あい"
+                 loading="lazy"
+                 width="600" height="600">
+            <!-- TODO: 実素材に差し替え -->
+            <h3>あい</h3>
+            <span class="member-role">Drums</span>
+            <p>ロックに行きます！</p>
+          </div>
+
+        </div>
+
+        <!-- About → Music への誘導 -->
+        <div class="section-cta fade-in">
+          <a href="#music" class="btn-secondary">楽曲を聴いてみる →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+      Music セクション（Step 6）
+    ======================================== -->
+    <section id="music">
+      <div class="section-inner">
+        <h2 class="section-title fade-in">Music</h2>
+
+        <!-- Spotify -->
+        <div class="music-spotify fade-in">
+          <!-- TODO: SPOTIFY_TRACK_ID_01 を実際のIDに差し替え -->
+          <iframe
+            src="https://open.spotify.com/embed/track/SPOTIFY_TRACK_ID_01"
+            title="Spotify楽曲試聴"
+            loading="lazy"
+            allow="encrypted-media"
+            style="width: 100%; height: 152px; border: none; border-radius: 12px;">
+          </iframe>
+        </div>
+
+        <!-- YouTube MV -->
+        <div class="music-videos fade-in">
+          <div class="video-wrap">
+            <!-- TODO: YOUTUBE_VIDEO_ID_01 を実際のIDに差し替え -->
+            <iframe
+              src="https://www.youtube.com/embed/YOUTUBE_VIDEO_ID_01"
+              title="【MV タイトル①】"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              style="aspect-ratio: 16/9; width: 100%; border: none;">
+            </iframe>
+          </div>
+          <div class="video-wrap">
+            <!-- TODO: YOUTUBE_VIDEO_ID_02 を実際のIDに差し替え -->
+            <iframe
+              src="https://www.youtube.com/embed/YOUTUBE_VIDEO_ID_02"
+              title="【MV タイトル②】"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              style="aspect-ratio: 16/9; width: 100%; border: none;">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- 配信リンク集 -->
+        <ul class="streaming-links fade-in" aria-label="配信サービスリンク">
+          <li>
+            <a href="https://open.spotify.com/artist/YOUR_ARTIST_ID" target="_blank" rel="noopener noreferrer" class="streaming-btn">
+              <!-- TODO: 差し替え -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+              Spotify
+            </a>
+          </li>
+          <li>
+            <a href="https://music.apple.com/artist/YOUR_ARTIST_ID" target="_blank" rel="noopener noreferrer" class="streaming-btn">
+              <!-- TODO: 差し替え -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.726-.69c-.369-.071-.ring-free-.148-1.125-.194-.144-.015-.292-.022-.44-.02H4.017c-.     148-.002-.296.005-.44.02-.777.047-1.545.228-2.232.598C.323 1.498-.22 2.78.072 4.276c.14.71.51 1.364 1.024 1.868a3.27 3.27 0 001.342.786c.157.044.317.078.48.1a8.3 8.3 0 001.056.069l14.05.002c.38 0 .754-.03 1.12-.09a4.23 4.23 0 001.687-.67c.734-.506 1.21-1.27 1.39-2.162a7.4 7.4 0 00.109-1.13c.007-.295.003-.59-.003-.885l-.333.001zM10.5 15V9l6 3-6 3z"/></svg>
+              Apple Music
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/@YOUR_BAND_CHANNEL" target="_blank" rel="noopener noreferrer" class="streaming-btn">
+              <!-- TODO: 差し替え -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              YouTube Music
+            </a>
+          </li>
+        </ul>
+
+        <!-- Music → Live への誘導 -->
+        <div class="section-cta fade-in">
+          <a href="#live" class="btn-secondary">ライブで会おう →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+      Live セクション（Step 7）
+    ======================================== -->
+    <section id="live">
+      <div class="section-inner">
+        <h2 class="section-title fade-in">Live</h2>
+
+        <!-- ========================================
+          ★ ライブ情報を追加するときのテンプレート ★
+          以下をコピーして、<div class="live-list"> の中に貼り付けてください。
+          日付が新しいものを一番上に置いてください。
+
+          <article class="live-card">
+            <time datetime="2026-06-20">2026.06.20 (土曜日)</time>
+            <h3>渋谷音楽堂</h3>
+            <p>OPEN 18:00 / START 18:30</p>
+            <a href="【チケットURL】" target="_blank" rel="noopener noreferrer" class="ticket-link">
+              チケットを購入
+            </a>
+          </article>
+
+        ======================================== -->
+
+        <div class="live-list fade-in">
+
+          <!-- サンプルライブ情報（TODO: 実際の情報に差し替え、または削除） -->
+          <article class="live-card">
+            <time datetime="2026-07-20">2026.07.20 (月・祝)</time>
+            <h3><!-- TODO: 差し替え -->渋谷 CLUB QUATTRO</h3>
+            <p>OPEN 17:30 / START 18:00</p>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="ticket-link">
+              <!-- TODO: チケットURLに差し替え -->
+              チケットを購入
+            </a>
+          </article>
+
+          <!-- ライブ情報がないときはこちらを表示（ライブがある場合はコメントアウト） -->
+          <!-- <p class="live-empty">次のライブ情報をお楽しみに！最新情報はSNSをチェック 🎸</p> -->
+
+        </div>
+
+        <!-- Live → Contact への誘導 -->
+        <div class="section-cta fade-in">
+          <a href="#contact" class="btn-secondary">お問い合わせ・ブッキング依頼 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+      Contact セクション（Step 8）
+    ======================================== -->
+    <section id="contact">
+      <div class="section-inner">
+        <h2 class="section-title fade-in">Contact</h2>
+
+        <p class="contact-desc fade-in">ブッキング・対バンのご依頼はこちらから。お気軽にどうぞ！</p>
+
+        <div class="contact-wrap fade-in">
+          <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <!-- TODO: YOUR_FORM_ID を Formspree で取得した実際のIDに差し替え -->
+
+            <div class="form-group">
+              <label for="name">お名前 <span class="required">*</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+
+            <div class="form-group">
+              <label for="email">メールアドレス <span class="required">*</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+
+            <div class="form-group">
+              <label for="type">お問い合わせ種別 <span class="required">*</span></label>
+              <select id="type" name="type" required>
+                <option value="" disabled selected>選択してください</option>
+                <option value="booking">ブッキング依頼</option>
+                <option value="taiban">対バン依頼</option>
+                <option value="general">一般お問い合わせ</option>
+                <option value="other">その他</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">お問い合わせ内容 <span class="required">*</span></label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">送信する</button>
+          </form>
+
+          <!-- 送信完了メッセージ（デフォルト非表示） -->
+          <div id="contact-thanks" class="hidden">
+            <p>お問い合わせありがとうございます。<br>内容を確認の上、ご連絡いたします。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+    フッター
+  ======================================== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <ul class="footer-sns" aria-label="SNSリンク">
+        <li>
+          <a href="https://x.com/YOUR_BAND_ACCOUNT" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/YOUR_BAND_ACCOUNT" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.tiktok.com/@YOUR_BAND_ACCOUNT" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.74a4.85 4.85 0 01-1.01-.05z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/@YOUR_BAND_CHANNEL" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </li>
+      </ul>
+      <p class="footer-copy">
+        <!-- TODO: バンド名に差し替え -->
+        &copy; <span id="footer-year"></span> リストネコ All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
