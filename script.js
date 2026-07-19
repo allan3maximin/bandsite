@@ -1,4 +1,3 @@
-
 document.addEventListener('DOMContentLoaded', () => {
   // ハンバーガーメニューのチェックボックス要素を取得
   const navToggle = document.getElementById('nav-toggle');
@@ -7,11 +6,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 各リンクにクリックイベントリスナーを設定
   navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-          // リンククリック後にモバイルメニューを閉じる（短い遅延で自然な動き）
-          setTimeout(() => { navToggle.checked = false; }, 120);
-      });
+    link.addEventListener('click', () => {
+      // リンククリック後にモバイルメニューを閉じる（短い遅延で自然な動き）
+      setTimeout(() => { navToggle.checked = false; }, 120);
+    });
   });
+
+  // スクロールで要素をふわっと表示する演出（.reveal 要素対象）
+  const revealEls = document.querySelectorAll('.reveal');
+  if (revealEls.length) {
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+      revealEls.forEach(el => el.classList.add('in-view'));
+    } else {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+      revealEls.forEach(el => observer.observe(el));
+    }
+  }
 });
 
 window.addEventListener("load", () => {
@@ -26,7 +44,7 @@ window.addEventListener("load", () => {
 });
 
 // Header shrink on scroll
-(function(){
+(function () {
   const body = document.body;
   const header = document.querySelector('.site-header');
   if (!header) return;
@@ -35,9 +53,9 @@ window.addEventListener("load", () => {
   const THRESHOLD = 48; // px
   let ticking = false;
 
-  function onScroll(){
+  function onScroll() {
     lastScroll = window.scrollY || window.pageYOffset;
-    if (!ticking){
+    if (!ticking) {
       window.requestAnimationFrame(() => {
         if (lastScroll > THRESHOLD) body.classList.add('header--small');
         else body.classList.remove('header--small');
