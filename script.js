@@ -33,14 +33,14 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 window.addEventListener("load", () => {
-  // ロード完了後、まずは2.5秒ロゴを表示
+  // ロード完了後、1.2秒ロゴを表示（従来の半分）
   setTimeout(() => {
     document.body.classList.add("is-loaded");
-    // さらに0.9秒後に完全にready（黒幕・ロゴを消す）
+    // さらに0.5秒後に完全にready（黒幕・ロゴを消す）
     setTimeout(() => {
       document.body.classList.add("is-ready");
-    }, 900);
-  }, 2500);
+    }, 500);
+  }, 1200);
 });
 
 // Header shrink on scroll
