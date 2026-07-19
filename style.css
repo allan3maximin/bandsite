@@ -601,3 +601,51 @@ body.header--small .site-header .logo { height: 34px; }
 }
 
 body.is-loaded .loading-logo { opacity: 0; pointer-events: none; }
+
+/* ==========================================================================
+   Round2 追加: MV複数化 / Apple Music埋め込み / Live削除に伴う調整
+   ========================================================================== */
+.video-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  width: 100%;
+}
+.video-sub-label {
+  font-family: var(--font-en);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 1.3rem 0 0.5rem;
+}
+.video-content--sub {
+  max-width: 480px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.5), 0 0 0 1px var(--line);
+}
+
+.disc-item--embed {
+  align-items: center;
+}
+.disc-item__label {
+  font-family: var(--font-en);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--pink);
+  margin-bottom: 0.2rem;
+}
+.disc-item--embed iframe {
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+}
+@media (min-width: 768px) {
+  .disc-item--embed {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    max-width: 680px !important;
+  }
+}
